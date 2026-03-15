@@ -46,19 +46,7 @@ flutter build apk --release
 
 ### 导入数据
 
-#### 方式一：Excel 导入
-1. 准备 Excel 文件，格式如下：
-   - 第1行：年份（如 2026年）
-   - 第2行：月份（1月, 2月, ...12月）
-   - 第3行起：平台数据
-     - 第1列：总债务金额
-     - 第2列：平台名称
-     - 第3列：还款日（如 15日）
-
-2. 点击首页「导入 Excel」按钮
-3. 选择 xlsx 文件
-
-#### 方式二：手动添加
+#### 手动添加
 1. 点击首页「手动添加」按钮
 2. 填写平台信息：
    - 平台名称（如：蚂蚁借呗、微粒贷）
@@ -95,8 +83,7 @@ lib/
 │   ├── add_platform_screen.dart  # 添加平台
 │   └── platform_detail_screen.dart  # 平台详情
 └── services/
-    ├── database_service.dart # 数据库服务
-    └── excel_importer.dart   # Excel 导入服务
+    └── database_service.dart # 数据库服务
 ```
 
 ## 数据模型
